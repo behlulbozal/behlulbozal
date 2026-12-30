@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="684" height="178" viewBox="0 0 684 178" role="img" aria-labelledby="title desc">
+  <title id="title">How I save 5 minutes</title>
+  <desc id="desc">Five minutes by hand, three hours to automate. A tabby cat sleeps on the longer bar beside a glass of Turkish tea.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #302d46 }
+    .paper { fill: #f6f5fc }
+    .label { font-size: 18px; font-weight: 500 }
+    .number { font-size: 18px; font-weight: 650; font-variant-numeric: tabular-nums }
+    .axis { stroke: #d4cfea }
+    .nap { stroke: #7369a8 }
+    .steam { stroke: #a99fc9 }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #1b1c2a }
+      text { fill: #eeedfc }
+      .axis { stroke: #41445c }
+      .nap { stroke: #bcb4ee }
+      .steam { stroke: #8f93b0 }
+    }
+  </style>
+  <rect width="684" height="178" rx="20" class="paper"/>
+  <text x="27" y="41" font-size="23" font-weight="700" letter-spacing="-.6">How I save 5 minutes</text>
+  <g stroke-width="1.3" class="axis">
+    <path d="M170 64v89"/>
+    <path d="M314 64v89M458 64v89M602 64v89" stroke-dasharray="2 5"/>
+  </g>
+  <g class="label">
+    <text x="28" y="90">By hand</text>
+    <text x="28" y="143">Automating it</text>
+  </g>
+  <rect x="170" y="74" width="12" height="20" rx="5" fill="#21b59e"/>
+  <rect x="170" y="127" width="432" height="20" rx="5" fill="#9180ef"/>
+  <g class="number">
+    <text x="193" y="90">5 min</text>
+    <text x="613" y="143">3 hrs</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- A glass of tea on a saucer -->
+    <g transform="translate(335 88)">
+      <path class="steam" stroke-width="1.9" d="M10 -5c4-6-7-8-1-15M18 -9c3-4-3-6 0-10"/>
+      <g stroke="#372d39" stroke-width="1.9">
+        <path fill="#fff9ea" d="M-5 33q19-4 38 0l-5 5H1z"/>
+        <path fill="#ffefdc" d="M2 1h24c-1 7-5 10-5 15s7 12 1 18H6c-6-6 1-13 1-18S3 9 2 1Z"/>
+        <path fill="#c65727" stroke="none" d="M6 8h16q-5 8-1 15 3 6 0 9H7q-3-3 0-9 4-7-1-15Z"/>
+        <path d="M6 8h16" stroke="#823525" stroke-width="1.5"/>
+        <path d="M10 23q-2 4-1 6" stroke="#ffbea0"/>
+      </g>
+    </g>
+    <!-- Drowsy ginger tabby -->
+    <g stroke="#302633" stroke-width="2.6">
+      <path d="M427 124c-15-24 0-56 35-59 42-6 76 17 74 47-1 10-8 15-27 15h-67z" fill="#ffb35d"/>
+      <path d="M455 67q-1 21 7 22t6-24M480 66q-4 16 1 17t10-15M503 73q-6 15-1 17t11-11" fill="#e6833b" stroke="none"/>
+      <path d="M503 126q-13 0-13-8t15-10" fill="#ffe2af"/>
+      <path d="M517 114c17-5 26 3 29 15 2 9-2 18 4 23 7 6 17-1 22-1 9 0 10 10 1 14-20 9-39-1-40-18-1-10 2-18-17-20" fill="#ffb35d"/>
+      <path d="M531 115l-4 11m14-4-9 6m13 6-10 1m10 10-10 2m15 8-6 8m17-8 3 10" stroke="#df7b3b" stroke-width="5"/>
+      <path d="M448 113c7-4 18-2 18 6 0 6-5 8-13 8h-20" fill="#fff0d6"/>
+      <path d="M454 123v3m5-3v2" stroke-width="1.4"/>
+      <path d="M378 100c0-7 4-12 6-14l-1-22q0-5 5-2l18 11c7-2 15-2 21 0l17-11q5-3 5 3l-1 22c4 6 6 12 5 19-2 17-21 21-40 21-19 0-38-7-35-27Z" fill="#ffb35d"/>
+      <path d="M389 82l-1-13 12 8zM434 77l10-8-1 13z" fill="#ef8c7d" stroke="none"/>
+      <path d="M405 74q3 14 6 14t0-15M416 73q0 17 4 17t3-17M428 75q-3 9 0 10t6-13" fill="#df7b3b" stroke="none"/>
+      <path d="M382 112q11-15 21-9c7 4 14 7 23 1 8-5 15-3 23 8-5 9-21 14-36 14-15 0-26-5-31-14Z" fill="#fff1d8" stroke="none"/>
+      <path d="M392 99q5 6 11 0m22 0q5 6 11 0"/>
+      <path d="M411 105l3 2 3-2z" fill="#302633" stroke-width="2"/>
+      <path d="M414 107q-2 6-6 3m6-3q2 6 6 3" stroke-width="1.7"/>
+      <path d="M385 107l-12-2m13 7-11 2m68-7 12-2m-12 7 10 3" stroke-width="1.8"/>
+      <path d="M391 108h4m38 0h4" stroke="#fa9a81" stroke-width="3.4"/>
+      <path d="M398 119c-10-4-18 2-18 11 0 13 17 14 20 4l3-6" fill="#fff1d8"/>
+      <path d="M386 136v2m5-2v3" stroke-width="1.6"/>
+    </g>
+    <g class="nap" stroke-width="2.4">
+      <path d="M436 48l7-1-6 8 7-1m7-18 10-2-8 12 10-2m8-24h13l-13 14h13"/>
+    </g>
+  </g>
+</svg>
